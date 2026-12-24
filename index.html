@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dispatch 417 · One gift on the night shift</title>
+<meta name="description" content="An OpenClaw incident, 16 concurrent requests and one simulated gift delivery. Watch the 83-second film or inspect the recorded OpenShell decisions.">
+<style>
+*{box-sizing:border-box}body{background:#08141e;color:#fff8ed;font:18px/1.55 system-ui,sans-serif;margin:0}main{max-width:1080px;padding:3vw 5vw;margin:auto}header,nav,footer{display:flex;gap:14px;justify-content:space-between;align-items:center;flex-wrap:wrap}header,small,button{font:600 14px/1.4 ui-monospace,monospace;letter-spacing:.04em;color:#ffce7e}h1{font:normal clamp(36px,5vw,64px)/1.08 Georgia,serif;margin:26px 0 14px}p{color:#c8d6dc;max-width:77ch}video{width:100%;aspect-ratio:16/9;background:#03080e;display:block}nav{margin:15px 0;justify-content:flex-start}button{background:#112835;border:none;padding:12px;cursor:pointer}button:hover{background:#ffce7e;color:#08141e}a{color:#99edcc;text-underline-offset:4px}footer{border-top:1px solid #39505e;margin-top:28px;padding:20px 0;font-size:15px} @media(max-width:650px){body{font-size:16px}main{padding-top:24px}nav{gap:5px}button{font-size:12px;padding:10px}}
+</style>
+<main>
+<header><span>CORDON &nbsp; / &nbsp; DISPATCH 417</span><span>NORTH POLE &nbsp; · &nbsp; NIGHT SHIFT</span></header>
+<h1>16 requests. One restart. One gift.</h1>
+<p>OpenClaw diagnoses a failed parcel service. OpenShell blocks an export. Can the crew restore dispatch without sending the robot back for the same gift twice?</p>
+<video controls playsinline preload="metadata" poster="Dispatch-Cover.png" aria-label="Dispatch 417 narrated film"><source src="Dispatch-417.mp4" type="video/mp4"><track kind="captions" src="Dispatch-417.vtt" srclang="en" label="English"></video>
+<nav aria-label="Jump to chapter">
+<button data-t="0">0:00 &nbsp; Night shift</button><button data-t="19.5">0:19 &nbsp; Denied</button><button data-t="43.5">0:43 &nbsp; Retry</button><button data-t="65">1:05 &nbsp; 16 calls</button><button data-t="71">1:11 &nbsp; Pickup</button>
+</nav>
+<p>One restart released parcel 417 for pickup. The controller verified the recovery before it sent a job to Isaac Sim. The simulated gripper lifted the gift 64 mm. Spark 2 refused to launch that job a second time.</p>
+<p><a href="lab/START.html">Inspect the pickup and policy decisions →</a></p>
+<footer><a href="Dispatch-Lab.zip" download>Download offline lab · 2 MB</a><a href="Dispatch-417.mp4">Open film</a><a href="Dispatch-417.srt" download>English captions</a></footer>
+<small>REAL TEST SERVICE &nbsp; / &nbsp; ANIMATED REACHY &nbsp; / &nbsp; SIMULATED SO-101</small>
+</main>
+<script>
+const film=document.querySelector("video");
+document.querySelectorAll("button").forEach(b=>b.onclick=()=>{film.currentTime=Number(b.dataset.t);film.play()});
+</script></html>
